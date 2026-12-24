@@ -144,4 +144,5 @@ function type(id,list){const el=document.getElementById(id);if(still){el.textCon
 type('ty1',['Data Analyst','Power BI Developer','Business Analyst','Reporting Analyst']);
 type('ty2',['You: total sales formula in DAX?\nAI:  Total Sales = SUM(Sales[Amount])','You: top 5 products in SQL?\nAI:  SELECT product, SUM(amount) FROM sales\n     GROUP BY product ORDER BY 2 DESC LIMIT 5;']);
 if(!still)['s','o','a'].forEach(id=>{const el=document.getElementById(id);let busy=false;const ob=new MutationObserver(()=>{if(busy)return;const f=el.textContent,v=+f.replace(/[^0-9]/g,'');busy=true;let t=0;const iv=setInterval(()=>{t++;el.textContent=f.replace(/[0-9][0-9,]*/,Math.round(v*t/20).toLocaleString('en-IN'));if(t===20){el.textContent=f;clearInterval(iv);setTimeout(()=>busy=false)}},30)});ob.observe(el,{childList:true})});
-</script></body></html>
+</script><div aria-hidden="true" style="position:fixed;right:14px;bottom:calc(76px + env(safe-area-inset-bottom,0px));z-index:20;pointer-events:none"><span style="font:600 12px system-ui,sans-serif;color:#7b879d;opacity:.55;white-space:nowrap">spidysatish88@gmail.com</span></div>
+</body></html>
