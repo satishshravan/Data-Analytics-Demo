@@ -1,0 +1,147 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Data Analytics &amp; Power BI Career Program</title>
+<meta name="claude:search" content="An interactive course landing page for a data analytics and Power BI career program. Visitors filter a sample sales dashboard, compare salary ranges, explore a six-step learning path.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f7fa;--card:#fff;--ink:#14213d;--mute:#56627a;--line:#dbe1ea;--navy:#1d3a66;--rust:#b9522a;--green:#147653;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1526;--card:#162038;--ink:#eef2f9;--mute:#a9b5cb;--line:#2b3854;--navy:#7fa6e0;--rust:#ee9068;--green:#55c79b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1526;--card:#162038;--ink:#eef2f9;--mute:#a9b5cb;--line:#2b3854;--navy:#7fa6e0;--rust:#ee9068;--green:#55c79b;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 Manrope,system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9;display:flex;gap:20px;padding:12px 5vw;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+section{max-width:1040px;margin:auto;padding:56px 20px}
+h1{font-size:clamp(32px,6vw,56px);line-height:1.1;letter-spacing:-.02em;margin:0 0 16px}
+h2{font-size:clamp(24px,4vw,34px);line-height:1.2;margin:0 0 12px}p{color:var(--mute);max-width:65ch}
+.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+.c b{display:block}.c p{margin:4px 0 0}
+button,.btn{font:600 14px Manrope,system-ui,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-block}
+button[aria-pressed=true],.btn{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.num{font-size:28px;font-weight:800}
+.bars{display:flex;align-items:flex-end;gap:8px;height:170px}
+.bars div{flex:1;background:var(--navy);border-radius:4px 4px 0 0;transition:height .35s;position:relative}
+.bars span{position:absolute;bottom:-24px;width:100%;text-align:center;font-size:12px;color:var(--mute)}
+.pay{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:center;margin:12px 0;font-size:14px}
+.track{position:relative;height:30px;background:var(--line);border-radius:6px}
+.track i{position:absolute;top:0;bottom:0;background:var(--green);border-radius:6px}
+.track em{position:absolute;right:8px;top:3px;font-style:normal;font-weight:800;font-size:13px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.hero{max-width:none;margin:0;background:linear-gradient(130deg,#101f45,#1d3a8a 55%,#0f766e);color:#fff;padding:64px max(20px,calc(50% - 500px));display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px;align-items:center}
+.hero p{color:#dbe6ff;font-size:18px}.hero .btn{background:#ffb454;border-color:#ffb454;color:#14213d}.hero button{background:transparent;color:#fff;border-color:#ffffff80}
+.art{display:flex;align-items:flex-end;gap:12px;height:250px;padding:24px;border-radius:24px;background:#ffffff14;border:1px solid #ffffff33;box-shadow:0 30px 60px #0006}
+.art i{flex:1;border-radius:8px 8px 3px 3px;background:linear-gradient(#ffb454,#f26b4e);transform-origin:bottom;animation:up 1s backwards}.art i:nth-child(even){background:linear-gradient(#5eead4,#14b8a6)}
+@keyframes up{from{transform:scaleY(0)}}
+h2:after{content:"";display:block;width:56px;height:5px;border-radius:5px;margin-top:8px;background:linear-gradient(90deg,#f26b4e,#14b8a6)}
+.c{border-radius:18px;box-shadow:0 10px 30px #14213d14}.g .c{border-top:4px solid var(--navy)}.g .c:nth-child(3n+2){border-top-color:var(--rust)}.g .c:nth-child(3n){border-top-color:var(--green)}
+button,.btn{border-radius:99px;transition:transform .2s}button:hover,.btn:hover{transform:translateY(-2px)}
+button[aria-pressed=true]{background:linear-gradient(90deg,#1d4ed8,#0f766e);color:#fff;border-color:transparent}
+.bars div{background:linear-gradient(#3b82f6,#14b8a6);border-radius:8px 8px 2px 2px}.track i{background:linear-gradient(90deg,#14b8a6,#3b82f6);opacity:.55}
+@media(prefers-reduced-motion:reduce){.art i{animation:none}}
+
+.hero{position:relative;overflow:hidden}.hero:before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;right:-90px;top:-120px;background:#14b8a655;filter:blur(60px);animation:drift 9s ease-in-out infinite alternate}.hero>*{position:relative}
+@keyframes drift{to{transform:translate(-120px,100px)}}
+.art{animation:drift2 4s ease-in-out infinite alternate}@keyframes drift2{to{transform:translateY(-12px)}}
+.tape{overflow:hidden;white-space:nowrap;background:#ffb454;color:#14213d;font-weight:800;padding:12px 0}.tape div{display:inline-block;animation:run 22s linear infinite}@keyframes run{to{transform:translateX(-50%)}}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}.flow .c{flex:1;min-width:150px;text-align:center;animation:drift2 2.5s ease-in-out infinite alternate}.flow .c:nth-child(2){animation-delay:.4s}.flow .c:nth-child(3){animation-delay:.8s}
+.g .c{transition:transform .25s}.g .c:hover{transform:translateY(-6px)}
+.js section:not(.hero){opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}.js section.on:not(.hero){opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important}.js section:not(.hero){opacity:1;transform:none}}
+
+body.deck nav,body.deck .tape{display:none}
+.deck section{display:none}.deck section.on{display:flex;flex-direction:column;justify-content:safe center;min-height:calc(100vh - 80px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));padding-top:28px;padding-bottom:28px;animation:slide .45s}
+.deck section.hero.on{display:grid;align-content:center;margin:0}.deck section>*:not(.conf){width:100%}
+@keyframes slide{from{opacity:0;transform:translateX(50px)}}
+body.deck{padding-bottom:80px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:12;display:flex;gap:10px;justify-content:center;align-items:center;padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px));background:var(--bg);border-top:1px solid var(--line)}
+.bar s{position:absolute;left:0;top:-3px;height:3px;background:linear-gradient(90deg,#f26b4e,#14b8a6);transition:width .3s}
+body:not(.deck){padding-bottom:80px}
+@media(min-width:900px) and (max-height:760px){h1{font-size:42px}.art{height:200px}.bars{height:120px}.pay{margin:8px 0}}
+@media(min-width:900px) and (max-height:760px){#demo{padding-top:12px!important;padding-bottom:12px!important}#demo p,#demo .row{margin:6px 0}#demo .c{padding:10px 16px}#demo .num{font-size:22px}#demo .bars{height:90px}#demo .c:has(.bars){padding-bottom:30px}}
+.deck .wait{opacity:0!important;visibility:hidden;animation:none!important}
+.role{font-size:24px;font-weight:800;color:#ffb454;min-height:40px;margin-bottom:8px}
+#ty1:after,#ty2:after{content:"▍";animation:blink .8s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+.term{background:#0b1430;color:#7ef0c4;font:600 15px/1.7 ui-monospace,Consolas,monospace;border-radius:14px;padding:16px 20px;margin-bottom:14px;height:94px;white-space:pre-wrap;overflow:auto}
+.viz{height:112px;margin-top:8px;font:600 13px/1.7 ui-monospace,Consolas,monospace;color:var(--green);overflow:hidden}
+.viz span{display:block;animation:seq 4s infinite both}@keyframes seq{0%{opacity:0;transform:translateX(-12px)}12%,90%{opacity:1;transform:none}100%{opacity:0}}
+.cells{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;max-width:420px}.cells i{height:22px;border-radius:4px;background:var(--green);animation:blip 2.4s infinite both}@keyframes blip{0%,100%{opacity:.15}40%{opacity:1}}
+.vb{display:flex;align-items:flex-end;gap:8px;height:100px;max-width:420px}.vb i{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(#3b82f6,#14b8a6);transform-origin:bottom;animation:rise 3s infinite both}@keyframes rise{0%{transform:scaleY(.05)}40%,100%{transform:none}}
+.flowx{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:30px}.viz .flowx b{display:inline-block;padding:8px 14px;border-radius:99px;border:2px solid var(--green);animation:glow 2s infinite}@keyframes glow{40%{background:var(--green);color:var(--card);transform:scale(1.12)}}
+.ic{font-size:30px;display:inline-block;animation:bob 2s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-6px) rotate(6deg)}}
+.sup{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.ty{text-align:center}.ty p{margin:0 auto 20px}.big{font-size:clamp(46px,9vw,100px);font-weight:800;line-height:1.3;background:linear-gradient(90deg,#f26b4e,#ffb454,#14b8a6,#3b82f6,#f26b4e);background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}@keyframes shine{to{background-position:300%}}
+.mail{display:inline-block;align-self:center;width:auto!important;max-width:100%;padding:14px 26px;border-radius:99px;background:var(--navy);color:var(--bg);font-weight:800;text-decoration:none;overflow-wrap:anywhere}
+.pipe{display:flex;justify-content:space-around;height:14px;margin:6px 0 14px}.pipe i{width:12px;height:12px;border-radius:50%;background:linear-gradient(90deg,#f26b4e,#14b8a6);animation:hop 1.5s ease-in-out infinite}@keyframes hop{50%{transform:translateY(-10px) scale(1.4);opacity:.4}}
+.big2{font-size:56px}.in{animation:slide .6s}
+.wa{margin-top:14px}.rows{height:100px;overflow:hidden;font:13px/1.7 ui-monospace,monospace;color:var(--rust);opacity:.7}.rows div{animation:roll 6s linear infinite}@keyframes roll{to{transform:translateY(-50%)}}
+#demo h2:before{content:"●";color:#14b8a6;margin-right:10px;animation:blink 1s steps(1) infinite}
+#demo .bars div,.track i{background-image:linear-gradient(110deg,transparent 35%,#ffffff99 50%,transparent 65%),linear-gradient(90deg,#14b8a6,#3b82f6);background-size:250% 100%,100% 100%;animation:sheen 2.5s linear infinite}@keyframes sheen{from{background-position:150% 0,0 0}to{background-position:-100% 0,0 0}}
+.pay:not(.wait) .track i{transform-origin:left;animation:grow 1s,sheen 2.5s linear infinite}@keyframes grow{from{transform:scaleX(0)}}
+#path+section .g .c:before{content:"🤖";display:inline-block;font-size:34px;animation:bob 1.6s ease-in-out infinite alternate}#path+section .g .c:nth-child(2):before{content:"⚡"}#path+section .g .c:nth-child(3):before{content:"✨"}
+.ty{position:relative;overflow:hidden}.conf{position:absolute;inset:0;pointer-events:none}.conf i{position:absolute;top:-20px;width:9px;height:15px;border-radius:2px;animation:fall 5s linear infinite}@keyframes fall{to{transform:translateY(100vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.conf{display:none}}
+</style></head><body>
+<nav><a href="#demo">Live demo</a><a href="#world">Use cases</a><a href="#pay">Salaries</a><a href="#path">Roadmap</a><a href="#support">Career support</a><a href="#thanks">Contact</a></nav>
+<section class="hero"><div><h1>Data Analytics &amp; Power BI: your route into a high-growth career</h1>
+<p>Learn to turn raw, messy data into business decisions. No technical background needed.</p><div class="role" aria-label="Career paths: analyst and developer roles">Become a <span id="ty1"></span></div>
+<div class="row"><a href="#demo"><button>Try a live dashboard</button></a></div></div><div class="art" aria-hidden="true"><i style="height:28%;animation-delay:0.0s"></i><i style="height:42%;animation-delay:0.1s"></i><i style="height:36%;animation-delay:0.2s"></i><i style="height:58%;animation-delay:0.30000000000000004s"></i><i style="height:52%;animation-delay:0.4s"></i><i style="height:76%;animation-delay:0.5s"></i><i style="height:100%;animation-delay:0.6000000000000001s"></i></div></section>
+<div class="tape" aria-hidden="true"><div>Excel ★ SQL ★ Power BI ★ Python ★ AI tools ★ Real projects ★ Excel ★ SQL ★ Power BI ★ Python ★ AI tools ★ Real projects ★ Excel ★ SQL ★ Power BI ★ Python ★ AI tools ★ Real projects ★ Excel ★ SQL ★ Power BI ★ Python ★ AI tools ★ Real projects ★ Excel ★ SQL ★ Power BI ★ Python ★ AI tools ★ Real projects ★ Excel ★ SQL ★ Power BI ★ Python ★ AI tools ★ Real projects ★ </div></div><section><h2>Decoding the chaos</h2><div class="pipe" aria-hidden="true"><i style="animation-delay:0.0s"></i><i style="animation-delay:0.3s"></i><i style="animation-delay:0.6s"></i><i style="animation-delay:0.8999999999999999s"></i><i style="animation-delay:1.2s"></i><i style="animation-delay:1.5s"></i><i style="animation-delay:1.7999999999999998s"></i><i style="animation-delay:2.1s"></i><i style="animation-delay:2.4s"></i><i style="animation-delay:2.6999999999999997s"></i></div><div class="flow"><div class="c"><div class="num">🗂️</div><b>Raw data</b><p>Messy tables and logs</p></div><div class="c"><div class="num">⚙️</div><b>Analytics engine</b><p>Clean, model, analyse</p></div><div class="c"><div class="num">💡</div><b>Business insight</b><p>A decision you can act on</p></div></div></section><section id="demo"><h2>From raw data to a clear answer</h2><p>Pick a region and watch the numbers update, just like a Power BI slicer. Sample data for illustration.</p>
+<div class="row" id="reg"></div><div class="g"><div class="c">Sales<div class="num" id="s"></div></div><div class="c">Orders<div class="num" id="o"></div></div><div class="c">Average order<div class="num" id="a"></div></div></div>
+<div class="c" style="margin-top:14px;padding-bottom:36px"><b>Monthly sales</b><div class="bars" id="bars"></div></div><p id="ins"></p></section>
+<section id="world"><h2>Analytics in the real world</h2><p>Every swipe, order and click creates data. Someone has to make sense of it.</p><div class="row" id="ut"></div><div class="c" id="uv" aria-live="polite"></div>
+</section><section><h2>Old way or new way?</h2><div class="row" id="wt"></div><div class="g" id="wv"></div><div class="wa" id="wa" aria-hidden="true"></div></section>
+<section id="pay"><h2>Earning potential</h2><p>Indicative annual ranges in lakhs (₹ LPA). Actual pay depends on skills, city and employer.</p><div id="pl"></div></section>
+<section id="path"><h2>Six steps from zero to job-ready</h2><div class="row" id="st"></div><div class="c" id="sv" aria-live="polite"></div>
+</section><section><h2>AI works alongside you</h2><div class="term"><span id="ty2"></span></div><div class="g"><div class="c"><b>ChatGPT and Claude</b><p>Draft formulas and queries, which you then check.</p></div><div class="c"><b>Power BI Copilot</b><p>Speeds up building report pages.</p></div><div class="c"><b>Google Gemini</b><p>Produces quick summaries of your data.</p></div></div></section>
+<section id="support"><h2>Career support that goes beyond class</h2><p>From your first lesson to your first project and interview.</p><div class="g sup"><div class="c"><div class="ic">🛠️</div><b>Practical training</b><p>Hands-on exercises and real-style projects.</p></div><div class="c"><div class="ic">🎤</div><b>Mock interviews</b><p>Practice rounds with clear feedback.</p></div><div class="c"><div class="ic">🧭</div><b>Mentorship</b><p>Guidance on your learning and career path.</p></div><div class="c"><div class="ic">💻</div><b>Online work support</b><p>Help with job tasks and doubts over online sessions.</p></div><div class="c"><div class="ic">🚀</div><b>Freelance work</b><p>Learn to find and deliver dashboard projects.</p></div><div class="c"><div class="ic">❓</div><b>Interview questions</b><p>Practise SQL, Power BI, Excel and Python questions.</p></div></div></section>
+<section id="thanks" class="ty"><div class="conf" aria-hidden="true"><i style="left:0%;background:#f26b4e;animation-delay:0.00s"></i><i style="left:37%;background:#ffb454;animation-delay:4.63s"></i><i style="left:74%;background:#14b8a6;animation-delay:4.26s"></i><i style="left:11%;background:#3b82f6;animation-delay:3.89s"></i><i style="left:48%;background:#f26b4e;animation-delay:3.52s"></i><i style="left:85%;background:#ffb454;animation-delay:3.15s"></i><i style="left:22%;background:#14b8a6;animation-delay:2.78s"></i><i style="left:59%;background:#3b82f6;animation-delay:2.41s"></i><i style="left:96%;background:#f26b4e;animation-delay:2.04s"></i><i style="left:33%;background:#ffb454;animation-delay:1.67s"></i><i style="left:70%;background:#14b8a6;animation-delay:1.30s"></i><i style="left:7%;background:#3b82f6;animation-delay:0.93s"></i><i style="left:44%;background:#f26b4e;animation-delay:0.56s"></i><i style="left:81%;background:#ffb454;animation-delay:0.19s"></i><i style="left:18%;background:#14b8a6;animation-delay:4.82s"></i><i style="left:55%;background:#3b82f6;animation-delay:4.45s"></i><i style="left:92%;background:#f26b4e;animation-delay:4.08s"></i><i style="left:29%;background:#ffb454;animation-delay:3.71s"></i><i style="left:66%;background:#14b8a6;animation-delay:3.34s"></i><i style="left:3%;background:#3b82f6;animation-delay:2.97s"></i><i style="left:40%;background:#f26b4e;animation-delay:2.60s"></i><i style="left:77%;background:#ffb454;animation-delay:2.23s"></i><i style="left:14%;background:#14b8a6;animation-delay:1.86s"></i><i style="left:51%;background:#3b82f6;animation-delay:1.49s"></i><i style="left:88%;background:#f26b4e;animation-delay:1.12s"></i><i style="left:25%;background:#ffb454;animation-delay:0.75s"></i><i style="left:62%;background:#14b8a6;animation-delay:0.38s"></i><i style="left:99%;background:#3b82f6;animation-delay:0.01s"></i></div><div><span class="big">Thank you!</span> <span style="font-size:clamp(40px,7vw,80px)">🙏</span></div><p>Ready to start your data career? Contact me.</p><a class="mail" href="mailto:spidysatish88@gmail.com">✉️ spidysatish88@gmail.com</a></section>
+<script>
+const $=i=>document.getElementById(i);
+function tabs(id,names,fn){names.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{[...$(id).children].forEach(x=>x.setAttribute('aria-pressed',x===b));fn(i)};$(id).append(b)});$(id).children[0].click()}
+const D={North:[12,15,14,19,22,26],South:[18,17,21,24,23,29],East:[8,9,12,11,14,15],West:[15,19,18,22,27,31]},O=[2400,3100,1500,2900],M=['Jan','Feb','Mar','Apr','May','Jun'];
+tabs('reg',['All India',...Object.keys(D)],i=>{const v=i?Object.values(D)[i-1]:M.map((_,m)=>Object.values(D).reduce((t,r)=>t+r[m],0)),t=v.reduce((a,b)=>a+b),n=i?O[i-1]:9900;
+$('s').textContent='₹'+t+' L';$('o').textContent=n.toLocaleString('en-IN');$('a').textContent='₹'+Math.round(t*1e5/n).toLocaleString('en-IN');
+if(!$('bars').children.length)$('bars').innerHTML=M.map(m=>`<div><span>${m}</span></div>`).join('');
+[...$('bars').children].forEach((d,m)=>{d.style.height=v[m]/Math.max(...v)*100+'%';d.title='₹'+v[m]+' L'});
+$('ins').textContent=`Insight: June sales are ${Math.round((v[5]/v[0]-1)*100)}% higher than January.`});
+const U=[['Zomato / Swiggy','Find the most ordered food on weekends.'],['YouTube','Find the best time to post for more views.'],['Amazon','Predict the next best-selling products.'],['Hospitals','Analyse patient reports to improve care.']];
+tabs('ut',U.map(x=>x[0]),i=>$('uv').innerHTML=`<span class="ic big2">${['🍔','▶️','📦','🏥'][i]}</span><p class="in">${U[i][1]}</p>`);
+const W=[['Slow to read','Hidden trends','Manual updates','Frustrated managers'],['Instant visual insights','Automated data feeds','Interactive filters','Faster decisions']];
+tabs('wt',['Spreadsheets of raw data','Dashboards'],i=>($('wa').innerHTML=i?'<div class="viz v2"><div class="vb">'+[35,55,48,70,62,88,100].map((v,k)=>`<i style="height:${v}%;animation-delay:${k*.12}s"></i>`).join('')+'</div></div>':'<div class="rows"><div>'+'1042 | ??? | 88.1 | N/A | 7731<br>2291 | #REF | 14.0 | --- | 0032<br>'.repeat(8)+'</div></div>',$('wv').innerHTML=W[i].map(x=>`<div class="c"><b style="color:var(--${i?'green':'rust'})">${x}</b></div>`).join('')));
+$('pl').innerHTML=[['MIS Executive',2.5,5],['Reporting Analyst',3,7],['Data Analyst',3,6],['Power BI Developer',4,8],['Business Analyst',5,10]].map(([r,a,b])=>`<div class="pay"><b>${r}</b><div class="track"><i style="left:${a*8}%;width:${(b-a)*8}%"></i><em>₹${a}–${b}</em></div></div>`).join('');
+function viz(i){const r=(n,f)=>Array.from({length:n},(_,k)=>f(k)).join(''),d=s=>`style="animation-delay:${s}s"`;
+return '<div class="viz v'+i+'" aria-hidden="true">'+[
+()=>'<div class="cells">'+r(24,k=>`<i ${d(k*.08)}></i>`)+'</div>',
+()=>['SELECT region, SUM(sales)','FROM orders','GROUP BY region;','✔ 4 rows returned'].map((t,k)=>`<span ${d(k*.6)}>${t}</span>`).join(''),
+()=>'<div class="vb">'+[40,65,50,85,70,100].map((v,k)=>`<i style="height:${v}%;animation-delay:${k*.15}s"></i>`).join('')+'</div>',
+()=>['>>> df = load("sales.csv")','>>> df = df.dropna()','>>> df.plot()','✔ Done'].map((t,k)=>`<span ${d(k*.6)}>${t}</span>`).join(''),
+()=>'<div class="flowx">'+['Prompt','AI','Verify','Insight'].map((t,k)=>`<b ${d(k*.4)}>${t}</b>`).join('→')+'</div>',
+()=>['Collect data','Clean and model','Build dashboard','Present insights'].map((t,k)=>`<span ${d(k*.6)}>✅ ${t}</span>`).join('')][i]()+'</div>'}
+const S=[['Excel','The foundation: cleaning, lookups and pivot tables.','Sales tracker'],['SQL','Data extraction: filter, join and group.','Customer query set'],['Power BI','Visualisation: data models, measures and slicers.','Sales dashboard'],['Python basics','Scripting: automate repetitive data tasks.','Data cleaning script'],['AI in analytics','The modern edge: prompt, verify and summarise.','AI-assisted report'],['Real projects','Portfolio building with end-to-end work.','HR or student performance dashboard']];
+tabs('st',S.map((x,i)=>i+1+'. '+x[0]),i=>$('sv').innerHTML=`<b>${S[i][0]}</b><p>${S[i][1]}</p><p>Sample project: ${S[i][2]}</p>${viz(i)}`);
+</script><div class="bar"><s id="pg"></s><button id="pv" aria-label="Previous slide">◀</button><span id="ct"></span><button id="nx" aria-label="Next slide">▶</button><button id="fs">Full screen</button><button id="md">Scroll view</button></div>
+<script>
+const sl=[...document.querySelectorAll('section')];let c=0,k=0;
+const tb=()=>[...sl[c].querySelectorAll('.row[id] button')];
+const bd=()=>tb().length?[]:[...sl[c].querySelectorAll('.flow .c,.g .c,.pay')];
+const max=()=>(tb().length||bd().length||1)-1;
+function show(n){k=n;const t=tb();if(t.length)t[k].click();bd().forEach((e,i)=>e.classList.toggle('wait',i>k))}
+function fwd(){if(k<max())show(k+1);else if(c<sl.length-1)go(c+1)}
+function back(){if(k>0)show(k-1);else if(c>0){go(c-1);show(max())}}
+function go(n){c=Math.max(0,Math.min(sl.length-1,n));sl.forEach((s,i)=>s.classList.toggle('on',i===c));show(0);$('ct').textContent=(c+1)+' / '+sl.length;$('pg').style.width=(c+1)/sl.length*100+'%';scrollTo({top:0,behavior:'instant'})}
+function mode(d){document.body.classList.toggle('deck',d);$('md').textContent=d?'Scroll view':'Slide view';['pv','nx','ct','pg'].forEach(i=>$(i).hidden=!d);if(d)go(c);else sl.forEach(s=>s.querySelectorAll('.wait').forEach(e=>e.classList.remove('wait')))}
+$('pv').onclick=back;$('nx').onclick=fwd;$('md').onclick=()=>mode(!document.body.classList.contains('deck'));
+$('fs').onclick=()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}};
+addEventListener('keydown',e=>{if(!document.body.classList.contains('deck'))return;if(e.key===' '&&e.target.tagName==='BUTTON')return;if(['ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();fwd()}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();back()}});
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{if(document.body.classList.contains('deck')){e.preventDefault();go(sl.indexOf(document.querySelector(a.getAttribute('href'))))}});
+mode(true);
+</script><script>
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function type(id,list){const el=document.getElementById(id);if(still){el.textContent=list[0];return}let i=0,n=0,d=1;(function tick(){n+=d;el.textContent=list[i].slice(0,n);let w=d>0?55:25;if(n>=list[i].length){d=-1;w=1800}else if(n<=0){d=1;i=(i+1)%list.length;w=300}setTimeout(tick,w)})()}
+type('ty1',['Data Analyst','Power BI Developer','Business Analyst','Reporting Analyst']);
+type('ty2',['You: total sales formula in DAX?\nAI:  Total Sales = SUM(Sales[Amount])','You: top 5 products in SQL?\nAI:  SELECT product, SUM(amount) FROM sales\n     GROUP BY product ORDER BY 2 DESC LIMIT 5;']);
+if(!still)['s','o','a'].forEach(id=>{const el=document.getElementById(id);let busy=false;const ob=new MutationObserver(()=>{if(busy)return;const f=el.textContent,v=+f.replace(/[^0-9]/g,'');busy=true;let t=0;const iv=setInterval(()=>{t++;el.textContent=f.replace(/[0-9][0-9,]*/,Math.round(v*t/20).toLocaleString('en-IN'));if(t===20){el.textContent=f;clearInterval(iv);setTimeout(()=>busy=false)}},30)});ob.observe(el,{childList:true})});
+</script></body></html>
